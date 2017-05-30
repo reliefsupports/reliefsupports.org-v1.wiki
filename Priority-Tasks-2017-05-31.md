@@ -1,4 +1,5 @@
-##Tasks
+## Tasks
+
 00. Share an incident/request/offer as a page with social media sharing
 01. [Add Tamil and English support https://github.com/reliefsupports/reliefsupports.org/issues/1]
 02. Responsiveness
@@ -20,6 +21,7 @@ https://github.com/reliefsupports/reliefsupports.org/issues/18
 15. [Register groups who collecting items and distribute] (https://github.com/reliefsupports/reliefsupports.org)/issues/21
 
 ## Documentation
+
 01. Documentation for local setup and test PRs - Kasun
 02. Docker setup - Chamila
 
