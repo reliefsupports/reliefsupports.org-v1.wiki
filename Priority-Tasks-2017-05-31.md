@@ -1,3 +1,4 @@
+This tasks listed as per priority order (0 - high priority, 15 - less priority)
 ## Tasks
 00. Refference numbers  
 https://github.com/reliefsupports/reliefsupports.org/issues/141
